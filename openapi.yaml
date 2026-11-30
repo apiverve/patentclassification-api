@@ -1,0 +1,102 @@
+openapi: 3.0.4
+info:
+  title: Patent Classification Lookup
+  description: >-
+    Patent Classification Lookup explains Cooperative Patent Classification
+    (CPC) codes: pass a section, class, subclass or group (H, H01, H01M,
+    H01M10/613) and get its title, its parents up to the section, how many US
+    patents use it and the codes below it. Or search subclass titles by keyword
+    (search=battery) to find the codes for a technology.
+  termsOfService: https://apiverve.com/terms/
+  contact:
+    name: APIVerve Support
+    email: hello@apiverve.com
+    url: https://apiverve.com/contact
+  version: 1.0.0
+externalDocs:
+  description: Learn more about APIVerve
+  url: https://docs.apiverve.com?utm_source=openapi
+servers:
+  - url: https://api.apiverve.com/
+paths:
+  /v1/patentclassification:
+    get:
+      summary: Patent Classification Lookup
+      description: >-
+        Get a CPC code's title, hierarchy, patent count and children, or search
+        subclass titles
+      operationId: patentclassification
+      parameters:
+        - name: code
+          in: query
+          schema:
+            type: string
+          required: false
+          description: CPC section, class, subclass or group, for example H01M10/613
+          example: H01M10/613
+        - name: search
+          in: query
+          schema:
+            type: string
+          required: false
+          description: Words to find in subclass titles, for example battery
+          example: battery
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    description: status
+                  error:
+                    type: string
+                    description: error
+                  data:
+                    type: object
+                    description: data
+              example:
+                status: ok
+                error: null
+                data:
+                  code: H01M10/613
+                  level: group
+                  title: >-
+                    Secondary cells; Manufacture thereof-Heating or cooling;
+                    Temperature control-Types of temperature control-Cooling or
+                    keeping cold
+                  patents: 5578
+                  section:
+                    code: H
+                    title: Electricity
+                  class:
+                    code: H01
+                    title: Electric elements
+                  subclass:
+                    code: H01M
+                    title: >-
+                      Processes or means, e.g. batteries, for the direct
+                      conversion of chemical energy into electrical energy
+                    patents: 108972
+                  mainGroup:
+                    code: H01M10/00
+                    title: Secondary cells; Manufacture thereof
+                    patents: 60769
+                  children: []
+        '401':
+          description: Your request was not authorized, or your API Key was invalid
+        '404':
+          description: Requested resource was not found
+        '500':
+          description: A server error has occurred, try again later
+components:
+  securitySchemes:
+    api_key:
+      type: apiKey
+      name: x-api-key
+      in: header
+security:
+  - api_key: []

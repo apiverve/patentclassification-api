@@ -17,7 +17,7 @@ namespace APIVerve.API.PatentClassificationLookup
         public string Code { get; set; }
 
         /// <summary>
-        /// Words to find in subclass titles, for example battery
+        /// Words to find in subclass and main-group titles, for example battery or machine learning
         /// </summary>
         [JsonProperty("search")]
         public string Search { get; set; }

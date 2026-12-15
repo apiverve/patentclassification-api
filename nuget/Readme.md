@@ -1,7 +1,7 @@
 Patent Classification Lookup API
 ============
 
-Patent Classification Lookup explains Cooperative Patent Classification (CPC) codes: pass a section, class, subclass or group (H, H01, H01M, H01M10/613) and get its title, its parents up to the section, how many US patents use it and the codes below it. Or search subclass titles by keyword (search=battery) to find the codes for a technology.
+Patent Classification Lookup explains Cooperative Patent Classification (CPC) codes: pass a section, class, subclass or group (H, H01, H01M, H01M10/613) and get its title, its parents up to the section, how many US patents use it and the codes below it. Or search subclass and main-group titles by keyword (search=battery, search=machine learning) to find the codes for a technology.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.PatentClassificationLookup.svg)](https://www.nuget.org/packages/APIVerve.API.PatentClassificationLookup)

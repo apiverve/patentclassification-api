@@ -1,6 +1,6 @@
 # [Patent Classification Lookup API](https://apiverve.com/marketplace/patentclassification?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Patent Classification Lookup explains Cooperative Patent Classification (CPC) codes: pass a section, class, subclass or group (H, H01, H01M, H01M10/613) and get its title, its parents up to the section, how many US patents use it and the codes below it. Or search subclass titles by keyword (search&#x3D;battery) to find the codes for a technology.
+Patent Classification Lookup explains Cooperative Patent Classification (CPC) codes: pass a section, class, subclass or group (H, H01, H01M, H01M10/613) and get its title, its parents up to the section, how many US patents use it and the codes below it. Or search subclass and main-group titles by keyword (search&#x3D;battery, search&#x3D;machine learning) to find the codes for a technology.
 
 The Patent Classification Lookup API provides a simple, reliable way to integrate patent classification lookup functionality into your applications. Built for developers who need production-ready patent classification lookup capabilities without the complexity of building from scratch.
 

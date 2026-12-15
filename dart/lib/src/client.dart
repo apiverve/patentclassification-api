@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [code] - CPC section, class, subclass or group, for example H01M10/613 [maxLength: 20]
-/// * [search] - Words to find in subclass titles, for example battery [maxLength: 100]
+/// * [search] - Words to find in subclass and main-group titles, for example battery or machine learning [maxLength: 100]
 class PatentclassificationClient {
   final String apiKey;
   final String baseUrl;

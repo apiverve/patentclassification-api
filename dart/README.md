@@ -1,6 +1,6 @@
 # Patent Classification Lookup API - Dart/Flutter Client
 
-Patent Classification Lookup explains Cooperative Patent Classification (CPC) codes: pass a section, class, subclass or group (H, H01, H01M, H01M10/613) and get its title, its parents up to the section, how many US patents use it and the codes below it. Or search subclass titles by keyword (search=battery) to find the codes for a technology.
+Patent Classification Lookup explains Cooperative Patent Classification (CPC) codes: pass a section, class, subclass or group (H, H01, H01M, H01M10/613) and get its title, its parents up to the section, how many US patents use it and the codes below it. Or search subclass and main-group titles by keyword (search=battery, search=machine learning) to find the codes for a technology.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_patentclassification.svg)](https://pub.dev/packages/apiverve_patentclassification)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_patentclassification: ^1.2.7
+  apiverve_patentclassification: ^1.2.8
 ```
 
 Then run:
